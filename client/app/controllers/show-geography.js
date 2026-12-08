@@ -5,7 +5,6 @@ import { isArray } from '@ember/array';
 import turfBbox from '@turf/bbox';
 import { generateCircleFromFeet } from 'labs-zap-search/helpers/generate-circle-from-feet';
 import GeographyParachuteController from './query-parameters/show-geography';
-import config from '../config/environment';
 import { EASEIS_DETERMINATIONS } from '../models/project/constants';
 
 const DEBOUNCE_MS = 500;
@@ -19,8 +18,6 @@ const MAX_PAGES = 30;
  * computed properties that help manage things like page numbers.
  */
 export default class ShowGeographyController extends GeographyParachuteController {
-  featureFlagShowSpeedShortTerm = config.featureFlagShowSpeedShortTerm;
-
   /**
    * Current page number used to paginate the results
    */
