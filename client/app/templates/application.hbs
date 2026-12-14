@@ -63,9 +63,12 @@
 </div>
 <div id="reveal-modal-container">
 </div>
-{{#ember-wormhole to="info-modal-container"}}
-  {{info-modal}}
-{{/ember-wormhole}}
+{{!-- 
+  Uncomment to use pop-up modal on page load
+  {{#ember-wormhole to="info-modal-container"}}
+    {{info-modal}}
+  {{/ember-wormhole}}
+--}}
 
 
 {{#if (string-includes currentRouteName "my-projects")}}
